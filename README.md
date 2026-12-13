@@ -30,9 +30,7 @@ HospitalManagementSystem/
 └── README.md
 ```
 
-## 💻 How to Run the Project
-
-**Step 1: Install Java**
+## 💻 How to Run the Project**Step 1: Install Java**
 
 Install the Java Development Kit (JDK) on your computer.
 
@@ -83,5 +81,4 @@ GitHub: [@AryanDoke13](https://github.com/AryanDoke13)
 
 
 ⭐ If you find this project useful, don't forget to give this repository a star!
-
 **Developed using Java ❤️**

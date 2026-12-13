@@ -78,11 +78,9 @@ java HospitalManagement
 
 ## 👨‍💻 Developer
 
-**Aryan Doke**
-
+Aryan Doke
 GitHub: [@AryanDoke13](https://github.com/AryanDoke13)
 
----
 
 ⭐ If you find this project useful, don't forget to give this repository a star!
 

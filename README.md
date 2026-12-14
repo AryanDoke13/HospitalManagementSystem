@@ -75,7 +75,6 @@ java HospitalManagement
 - Generate patient billing reports.
 
 ## 👨‍💻 Developer
-
 Aryan Doke
 GitHub: [@AryanDoke13](https://github.com/AryanDoke13)
 

@@ -1,5 +1,4 @@
 # 🏥 Hospital Management System in Java
-
 ## 📌 Project Overview
 
 The **Hospital Management System** is a simple console-based application developed using Java. It helps manage essential hospital operations, including doctors, patients, medicines, laboratories, facilities, and hospital workers.
